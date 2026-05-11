@@ -14,24 +14,24 @@
 <link rel="canonical" href="https://tudominio.com">
 
 <!-- Open Graph — así se ve al compartir en WhatsApp / Facebook -->
-<meta property="og:type" content="restaurant">
-<meta property="og:title" content="La Mesa — Restaurante en Córdoba, Veracruz">
+<meta property="og:type"        content="restaurant">
+<meta property="og:title"       content="La Mesa — Restaurante en Córdoba, Veracruz">
 <meta property="og:description" content="Cocina tradicional con alma contemporánea. Ingredientes frescos, recetas de generación en generación. ¡Haz tu reserva por WhatsApp!">
-<meta property="og:image" content="https://tudominio.com/img/og-cover.jpg">
-<meta property="og:url" content="https://tudominio.com">
-<meta property="og:locale" content="es_MX">
-<meta property="og:site_name" content="La Mesa Restaurante">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="La Mesa — Restaurante en Córdoba, Veracruz">
+<meta property="og:image"       content="https://tudominio.com/img/og-cover.jpg">
+<meta property="og:url"         content="https://tudominio.com">
+<meta property="og:locale"      content="es_MX">
+<meta property="og:site_name"   content="La Mesa Restaurante">
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:title"       content="La Mesa — Restaurante en Córdoba, Veracruz">
 <meta name="twitter:description" content="Cocina tradicional con alma contemporánea. ¡Haz tu reserva por WhatsApp!">
-<meta name="twitter:image" content="https://tudominio.com/img/og-cover.jpg">
+<meta name="twitter:image"       content="https://tudominio.com/img/og-cover.jpg">
 
 <!-- Schema.org — Google entiende que es un restaurante -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org","@type":"Restaurant",
   "name":"La Mesa","description":"Cocina tradicional mexicana en Córdoba, Veracruz",
-  "url":"https://tudominio.com","telephone":"+5212345678901",
+  "url":"https://tudominio.com","telephone":"+522712396427",
   "address":{"@type":"PostalAddress","streetAddress":"Calle Ejemplo 123","addressLocality":"Córdoba","addressRegion":"Veracruz","addressCountry":"MX"},
   "openingHoursSpecification":[
     {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"21:00"},
@@ -45,234 +45,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<style>
-/* ═══════════════════════════════════════
-   VARIABLES — cambia colores aquí
-═══════════════════════════════════════ */
-:root{
-  --cream:#FAF7F2; --sand:#EDE8DF; --terracotta:#C4622D;
-  --terra-light:#E8866A; --terra-dark:#8B3E18; --espresso:#2C1A0E;
-  --gold:#C49A3C; --gold-light:#E8C86A; --white:#FFFFFF;
-  --serif:'Playfair Display',Georgia,serif; --sans:'DM Sans',sans-serif;
-  --text-main:#1E0F06; --text-muted:#6B4535; --text-faint:#9A7060;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--cream);color:var(--text-main);line-height:1.6;overflow-x:hidden}
-
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(250,247,242,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(196,98,45,0.18)}
-.nav-logo{font-family:var(--serif);font-size:1.6rem;color:var(--terracotta);font-style:italic;text-decoration:none}
-.nav-links{display:flex;gap:2.5rem;list-style:none}
-.nav-links a{font-size:0.88rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;color:var(--text-main);opacity:0.75;transition:opacity 0.2s,color 0.2s}
-.nav-links a:hover{opacity:1;color:var(--terracotta)}
-.nav-cta{background:var(--terracotta);color:var(--white);padding:0.6rem 1.4rem;border-radius:2px;font-size:0.85rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:background 0.2s}
-.nav-cta:hover{background:var(--terra-dark)}
-
-/* ── HERO ── */
-.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:80px}
-.hero-text{display:flex;flex-direction:column;justify-content:center;padding:6rem 4rem 4rem 5rem}
-.hero-tag{font-size:0.78rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--terracotta);margin-bottom:1.5rem;display:flex;align-items:center;gap:12px}
-.hero-tag::before{content:'';display:inline-block;width:32px;height:1.5px;background:var(--terracotta)}
-.hero-title{font-family:var(--serif);font-size:clamp(3rem,5vw,5.5rem);line-height:1.05;color:var(--text-main);margin-bottom:1.5rem}
-.hero-title em{color:var(--terracotta);font-style:italic}
-.hero-desc{font-size:1.05rem;color:var(--text-muted);max-width:420px;line-height:1.75;margin-bottom:2.5rem}
-.hero-actions{display:flex;gap:1rem;align-items:center}
-.btn-primary{background:var(--terracotta);color:var(--white);padding:1rem 2rem;border-radius:2px;font-size:0.9rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:background 0.2s,transform 0.15s;display:inline-block}
-.btn-primary:hover{background:var(--terra-dark);transform:translateY(-1px)}
-.btn-outline{color:var(--text-main);padding:1rem 1.8rem;border-radius:2px;font-size:0.9rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;border:2px solid rgba(44,26,14,0.35);transition:border-color 0.2s,color 0.2s;display:inline-block}
-.btn-outline:hover{border-color:var(--terracotta);color:var(--terracotta)}
-.hero-image{position:relative;overflow:hidden}
-/* ── HERO CAROUSEL ── */
-.hero-slides{width:100%;height:100%;position:relative}
-.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s ease;filter:saturate(0.88)}
-.hero-slide.active{opacity:1}
-.hero-badge{position:absolute;bottom:3rem;left:-1.5rem;background:var(--white);padding:1.2rem 1.5rem;border-radius:4px;box-shadow:0 8px 40px rgba(44,26,14,0.2);z-index:2}
-.badge-number{font-family:var(--serif);font-size:2.2rem;color:var(--terracotta);line-height:1}
-.badge-text{font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-faint);margin-top:4px;font-weight:600}
-.hero-slide-dots{position:absolute;bottom:1.5rem;right:1.5rem;display:flex;gap:6px;z-index:2}
-.hero-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.4);cursor:pointer;transition:all 0.3s;border:none}
-.hero-dot.active{background:rgba(255,255,255,0.9);width:18px;border-radius:3px}
-
-/* ── HOURS STRIP ── */
-.hours-strip{background:var(--terra-dark);color:var(--cream);padding:1.2rem 5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
-.hours-strip-title{font-size:0.72rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-light);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.hours-strip-title::before{content:'🕐'}
-.hours-grid{display:flex;gap:2.5rem;flex-wrap:wrap}
-.hour-item{text-align:center}
-.hour-day{font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(250,247,242,0.5);margin-bottom:2px}
-.hour-time{font-size:0.92rem;font-weight:600;color:var(--cream)}
-.open-status{display:flex;align-items:center;gap:7px;font-size:0.8rem;color:rgba(250,247,242,0.65);font-weight:500}
-.dot-live{width:7px;height:7px;border-radius:50%;flex-shrink:0}
-.dot-open{background:#4ADE80;animation:blink 2s ease-in-out infinite}
-.dot-closed{background:#F87171}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
-
-/* ── SECTIONS ── */
-section{padding:7rem 5rem}
-.section-label{font-size:0.75rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--terracotta);margin-bottom:1rem;display:flex;align-items:center;gap:10px}
-.section-label::before{content:'';width:24px;height:1.5px;background:var(--terracotta)}
-.section-title{font-family:var(--serif);font-size:clamp(2.2rem,3.5vw,3.2rem);line-height:1.15;color:var(--text-main);margin-bottom:1rem}
-.section-subtitle{font-size:1rem;color:var(--text-muted);max-width:520px;font-weight:400;line-height:1.7}
-
-/* ── MENU ── */
-#menu{background:var(--espresso)}
-#menu .section-label{color:var(--gold-light)}
-#menu .section-label::before{background:var(--gold-light)}
-#menu .section-title{color:#FAF7F2}
-#menu .section-subtitle{color:rgba(250,247,242,0.72)}
-.menu-tabs{display:flex;margin:3rem 0 0;border-bottom:1px solid rgba(255,255,255,0.12);flex-wrap:wrap}
-.tab-btn{background:none;border:none;cursor:pointer;font-family:var(--sans);font-size:0.85rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(250,247,242,0.45);padding:0.8rem 1.5rem;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color 0.2s,border-color 0.2s}
-.tab-btn:hover{color:rgba(250,247,242,0.8)}
-.tab-btn.active{color:var(--gold-light);border-bottom-color:var(--gold-light)}
-/* Especialidad tab */
-.tab-btn.tab-special{color:var(--gold-light);background:linear-gradient(135deg,rgba(196,154,60,0.15),rgba(232,134,106,0.1));border-left:1px solid rgba(196,154,60,0.2);border-right:1px solid rgba(196,154,60,0.2);padding-left:1.8rem;padding-right:1.8rem}
-.tab-btn.tab-special::before{content:'✦ ';display:inline-block;animation:pulse 2s ease-in-out infinite}
-.tab-btn.tab-special.active{color:#fff;background:linear-gradient(135deg,rgba(196,154,60,0.28),rgba(232,134,106,0.18));border-bottom-color:var(--gold-light)}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.45;transform:scale(0.82)}}
-.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5px;background:rgba(255,255,255,0.07);margin-top:2.5rem}
-.menu-item{background:rgba(44,26,14,0.55);padding:1.8rem 2rem;display:flex;flex-direction:column;gap:0.5rem;transition:background 0.2s;opacity:0;transform:translateY(16px);transition:opacity 0.45s,transform 0.45s,background 0.2s}
-.menu-item.show{opacity:1;transform:translateY(0)}
-.menu-item:hover{background:rgba(196,98,45,0.16)}
-.menu-item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
-.menu-item-name{font-family:var(--serif);font-size:1.15rem;color:#FAF7F2;font-weight:700}
-.menu-item-price{font-size:1rem;color:var(--gold-light);font-weight:700;white-space:nowrap}
-.menu-item-desc{font-size:0.87rem;color:rgba(250,247,242,0.7);line-height:1.6}
-.menu-badge{display:inline-block;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:2px;margin-top:0.4rem;width:fit-content;font-weight:700}
-.badge-pop{background:rgba(196,154,60,0.22);color:var(--gold-light)}
-.badge-new{background:rgba(196,98,45,0.28);color:#F0A080}
-/* Especialidad card */
-.menu-item-special{background:linear-gradient(135deg,#5C300A,#8B3E18 50%,#7A3510) !important;border:1px solid rgba(232,200,106,0.32);grid-column:1/-1;flex-direction:row;align-items:center;gap:2rem;padding:2.2rem 2.5rem;position:relative;overflow:hidden}
-.menu-item-special::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 78% 50%,rgba(196,154,60,0.14),transparent 60%);pointer-events:none}
-.menu-item-special:hover{background:linear-gradient(135deg,#6B3810,#9B4E22 50%,#8A4020) !important}
-.special-shimmer{position:absolute;top:0;left:-100%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.04),transparent);animation:shimmer 4s ease-in-out infinite}
-@keyframes shimmer{0%{left:-100%}55%,100%{left:160%}}
-.special-crown{font-size:2.6rem;flex-shrink:0;animation:float 3s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.special-content{flex:1}
-.special-tag-row{display:flex;align-items:center;gap:10px;margin-bottom:0.5rem}
-.special-tag{font-size:0.63rem;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;padding:4px 10px;border-radius:2px;background:linear-gradient(90deg,var(--gold),#D4A830);color:var(--espresso)}
-.special-sublabel{font-size:0.7rem;color:rgba(250,247,242,0.45);letter-spacing:0.12em;text-transform:uppercase;font-weight:600}
-.special-name{font-family:var(--serif);font-size:1.7rem;color:#FAF7F2;font-weight:700;line-height:1.15;margin-bottom:0.4rem}
-.special-desc{font-size:0.88rem;color:rgba(250,247,242,0.75);line-height:1.65}
-.special-note{font-size:0.75rem;color:rgba(232,200,106,0.7);margin-top:0.5rem;font-style:italic}
-.special-price-wrap{flex-shrink:0;text-align:right}
-.special-price{font-family:var(--serif);font-size:2.2rem;color:var(--gold-light);font-weight:700;line-height:1}
-.special-price-label{font-size:0.63rem;color:rgba(250,247,242,0.4);text-transform:uppercase;letter-spacing:0.12em;margin-top:4px;font-weight:600}
-/* banner */
-.special-banner{display:none;align-items:center;gap:14px;margin:2rem 0 0;background:linear-gradient(90deg,rgba(196,154,60,0.18),rgba(196,98,45,0.12));border:1px solid rgba(196,154,60,0.28);border-radius:3px;padding:0.9rem 1.4rem}
-.special-banner.on{display:flex}
-.s-dot{width:7px;height:7px;border-radius:50%;background:var(--gold-light);animation:blink 1.5s ease-in-out infinite;flex-shrink:0}
-.s-label{font-size:0.68rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);white-space:nowrap}
-.s-text{font-size:0.9rem;color:rgba(250,247,242,0.82);font-style:italic}
-
-/* ── GALLERY CAROUSEL ── */
-#gallery{padding:7rem 0;background:var(--sand)}
-#gallery .inner{padding:0 5rem 2.5rem}
-.gallery-carousel-wrap{position:relative;overflow:hidden}
-.gallery-track{display:flex;transition:transform 0.5s cubic-bezier(0.4,0,0.2,1)}
-.gallery-slide{min-width:100%;height:500px;background-size:cover;background-position:center;position:relative;flex-shrink:0}
-/* ── AGREGA TUS FOTOS AQUÍ ──
-   Reemplaza cada URL con el link directo de tu imagen.
-   Google Drive: abre la imagen → clic derecho → Obtener enlace → copia el ID
-   y forma: https://drive.google.com/uc?export=view&id=TU_ID
-   También puedes usar Imgur, ImgBB u otro host de imágenes.
-*/
-/* ══ GALERÍA — reemplaza con tus fotos en la carpeta img/ ══ */
-.gallery-slide:nth-child(1) {background-image:url('img/galeria-01.jpg')}
-.gallery-slide:nth-child(2) {background-image:url('img/galeria-02.jpg')}
-.gallery-slide:nth-child(3) {background-image:url('img/galeria-03.jpg')}
-.gallery-slide:nth-child(4) {background-image:url('img/galeria-04.jpg')}
-.gallery-slide:nth-child(5) {background-image:url('img/galeria-05.jpg')}
-.gallery-slide:nth-child(6) {background-image:url('img/galeria-06.jpg')}
-.gallery-slide:nth-child(7) {background-image:url('img/galeria-07.jpg')}
-.gallery-slide:nth-child(8) {background-image:url('img/galeria-08.jpg')}
-.gallery-slide:nth-child(9) {background-image:url('img/galeria-09.jpg')}
-.gallery-slide:nth-child(10){background-image:url('img/galeria-10.jpg')}
-.gallery-slide-caption{position:absolute;bottom:0;left:0;right:0;padding:1.5rem 2rem;background:linear-gradient(transparent,rgba(44,26,14,0.7));color:rgba(250,247,242,0.85);font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase}
-.gallery-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(250,247,242,0.18);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,0.2);color:white;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s;z-index:2}
-.gallery-nav:hover{background:rgba(250,247,242,0.32)}
-.gallery-nav.prev{left:1.5rem}
-.gallery-nav.next{right:1.5rem}
-.gallery-counter{position:absolute;top:1.2rem;right:1.5rem;background:rgba(44,26,14,0.55);color:rgba(250,247,242,0.8);padding:4px 12px;border-radius:20px;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;z-index:2}
-.gallery-dots{display:flex;gap:6px;justify-content:center;padding:1.5rem 0 0}
-.g-dot{width:6px;height:6px;border-radius:50%;background:rgba(196,98,45,0.25);border:none;cursor:pointer;transition:all 0.25s}
-.g-dot.active{background:var(--terracotta);width:18px;border-radius:3px}
-
-/* ── REVIEWS GRID ── */
-#reviews{background:var(--cream)}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:3.5rem;background:rgba(196,98,45,0.12)}
-.review-card{background:var(--cream);padding:2.2rem 2rem;display:flex;flex-direction:column;gap:0.9rem;transition:background 0.2s}
-.review-card:hover{background:var(--white)}
-.stars{display:flex;gap:4px}
-.star{width:13px;height:13px;background:var(--gold);clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
-.review-text{font-family:var(--serif);font-size:0.98rem;font-style:italic;color:var(--text-main);line-height:1.72;flex-grow:1}
-.review-footer{display:flex;align-items:center;gap:11px}
-.author-avatar{width:38px;height:38px;border-radius:50%;background:var(--terracotta);color:white;display:flex;align-items:center;justify-content:center;font-size:0.82rem;font-weight:700;flex-shrink:0}
-.author-name{font-weight:600;font-size:0.88rem;color:var(--text-main)}
-.author-meta{font-size:0.74rem;color:var(--text-faint);margin-top:2px}
-.review-source-badge{display:inline-block;font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:2px 7px;border-radius:2px;margin-top:6px;background:rgba(196,98,45,0.08);color:rgba(196,98,45,0.6)}
-
-/* ── CONTACT + MAP ── */
-#contact{padding:0;background:var(--terracotta)}
-.contact-top{padding:6rem 5rem;text-align:center}
-#contact .section-label{justify-content:center;color:rgba(255,255,255,0.72)}
-#contact .section-label::before{background:rgba(255,255,255,0.72)}
-#contact .section-title{color:white;max-width:680px;margin:0 auto 1.4rem}
-#contact .section-subtitle{color:rgba(255,255,255,0.82);margin:0 auto 3rem}
-.contact-actions{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:3.5rem}
-.btn-whatsapp{background:#25D366;color:white;padding:1.1rem 2.2rem;border-radius:2px;font-size:0.9rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px;transition:background 0.2s,transform 0.15s}
-.btn-whatsapp:hover{background:#128C7E;transform:translateY(-2px)}
-.btn-white-outline{background:transparent;color:white;padding:1.1rem 2.2rem;border-radius:2px;font-size:0.9rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;border:2px solid rgba(255,255,255,0.6);transition:border-color 0.2s,background 0.2s;display:inline-block}
-.btn-white-outline:hover{border-color:white;background:rgba(255,255,255,0.1)}
-.contact-info-grid{display:flex;justify-content:center;gap:3.5rem;flex-wrap:wrap}
-.contact-info-item{text-align:center}
-.contact-info-label{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.18em;color:rgba(255,255,255,0.55);margin-bottom:0.35rem;font-weight:700}
-.contact-info-value{font-size:0.98rem;color:rgba(255,255,255,0.92);font-weight:500}
-/* Map */
-.map-wrapper{width:100%;height:380px;position:relative;overflow:hidden}
-.map-wrapper iframe{width:100%;height:100%;border:0;display:block;filter:saturate(0.82) contrast(1.05)}
-.map-label{position:absolute;top:1.4rem;left:1.4rem;background:var(--espresso);color:var(--cream);padding:0.65rem 1.1rem;border-radius:3px;font-size:0.78rem;font-weight:600;letter-spacing:0.07em;box-shadow:0 4px 16px rgba(44,26,14,0.28);display:flex;align-items:center;gap:7px}
-
-/* ── FOOTER ── */
-footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:0.8rem;letter-spacing:0.04em}
-.footer-logo{font-family:var(--serif);font-size:1.2rem;color:rgba(250,247,242,0.68);font-style:italic}
-.footer-links{display:flex;gap:2rem}
-.footer-links a{color:rgba(250,247,242,0.38);text-decoration:none;font-size:0.76rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;transition:color 0.2s}
-.footer-links a:hover{color:rgba(250,247,242,0.75)}
-
-/* ── ANIMATIONS ── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
-.fade-up{animation:fadeUp 0.8s ease forwards;opacity:0}
-.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
-
-/* ── MOBILE ── */
-@media(max-width:960px){
-  nav{padding:1rem 1.5rem}
-  .nav-links{display:none}
-  .hero{grid-template-columns:1fr;min-height:auto}
-  .hero-text{padding:7rem 2rem 3rem}
-  .hero-image{height:58vw}
-  .hours-strip{padding:1.2rem 1.5rem}
-  .hours-grid{gap:1.5rem}
-  section{padding:5rem 1.5rem}
-  #gallery .inner{padding:0 1.5rem 2rem}
-  .gallery-slide{height:320px}
-  .reviews-grid{grid-template-columns:1fr 1fr}
-  .contact-top{padding:5rem 1.5rem}
-  .contact-info-grid{gap:2rem}
-  .map-wrapper{height:280px}
-  footer{padding:2rem 1.5rem;flex-direction:column;text-align:center}
-  .footer-links{flex-wrap:wrap;justify-content:center}
-  .menu-item-special{flex-direction:column;gap:1rem}
-  .special-price-wrap{text-align:left}
-}
-@media(max-width:600px){
-  .reviews-grid{grid-template-columns:1fr}
-  .hero-image{height:70vw}
-}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -286,7 +59,8 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
     <li><a href="#reviews">Reseñas</a></li>
     <li><a href="#contact">Contacto</a></li>
   </ul>
-  <a href="https://wa.me/5212345678901?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20una%20reservaci%C3%B3n" class="nav-cta" target="_blank">Reservar</a>
+  <!-- ══ CAMBIA el número de WhatsApp aquí ══ -->
+  <a href="https://wa.me/522712396427?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20una%20reservaci%C3%B3n" class="nav-cta" target="_blank">Reservar</a>
 </nav>
 
 <!-- HERO -->
@@ -302,7 +76,7 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
   </div>
   <div class="hero-image">
     <div class="hero-slides" id="heroSlides">
-      <!-- ══ HERO — usa las mismas fotos de la galería o pon otras ══ -->
+      <!-- ══ HERO — pon aquí tus 4 mejores fotos ══ -->
       <div class="hero-slide active" style="background-image:url('img/hero-01.jpg')"></div>
       <div class="hero-slide"        style="background-image:url('img/hero-02.jpg')"></div>
       <div class="hero-slide"        style="background-image:url('img/hero-03.jpg')"></div>
@@ -319,6 +93,7 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
 <!-- HORARIOS STRIP -->
 <div class="hours-strip" id="horarios">
   <div class="hours-strip-title">Horarios de atención</div>
+  <!-- ══ CAMBIA los horarios aquí ══ -->
   <div class="hours-grid">
     <div class="hour-item"><div class="hour-day">Lun – Vie</div><div class="hour-time">8:00 – 21:00</div></div>
     <div class="hour-item"><div class="hour-day">Sábado</div><div class="hour-time">9:00 – 21:00</div></div>
@@ -332,24 +107,19 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
   <div class="section-label">Lo que ofrecemos</div>
   <h2 class="section-title">Nuestro menú</h2>
   <p class="section-subtitle">Platos preparados con amor y con los mejores ingredientes de la región.</p>
-
   <div class="menu-tabs">
     <button class="tab-btn active" onclick="filterMenu('todos',this)">Todos</button>
     <button class="tab-btn" onclick="filterMenu('entrada',this)">Entradas</button>
     <button class="tab-btn" onclick="filterMenu('principal',this)">Principales</button>
     <button class="tab-btn" onclick="filterMenu('postre',this)">Postres</button>
-    <!-- ══ ESPECIALIDAD DEL DÍA ══
-         Cambia active="true" a active="false" para ocultarla.
-         Edita nombre, precio, descripción y nota abajo en el JS. -->
+    <!-- ══ ESPECIALIDAD — edítala en main.js (const SPECIAL) ══ -->
     <button class="tab-btn tab-special" id="specialTab" onclick="filterMenu('especial',this)">Especialidad del día</button>
   </div>
-
   <div class="special-banner" id="specialBanner">
     <div class="s-dot"></div>
     <span class="s-label">Hoy especial</span>
     <span class="s-text" id="specialBannerText"></span>
   </div>
-
   <div class="menu-grid" id="menuGrid"></div>
 </section>
 
@@ -361,12 +131,7 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
     <p class="section-subtitle">Cada platillo es una obra. Aquí compartimos lo que sale de nuestra cocina con orgullo.</p>
   </div>
   <div class="gallery-carousel-wrap">
-    <!-- ══ GALERÍA ══
-         Reemplaza las URLs en el CSS (gallery-slide:nth-child) con tus fotos.
-         Google Drive: abre foto → compartir → "Cualquier persona con el enlace"
-         → copia el ID del link → pega como:
-         https://drive.google.com/uc?export=view&id=AQUI_VA_EL_ID
-    -->
+    <!-- ══ GALERÍA — los fondos se ponen en styles.css (.gallery-slide:nth-child) ══ -->
     <div class="gallery-track" id="galleryTrack">
       <div class="gallery-slide"><div class="gallery-slide-caption">Ambiente · La Mesa</div></div>
       <div class="gallery-slide"><div class="gallery-slide-caption">Nuestros platillos</div></div>
@@ -391,7 +156,7 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
   <div class="section-label">Lo que dicen</div>
   <h2 class="section-title">Reseñas de clientes</h2>
   <p class="section-subtitle">La mejor publicidad son las palabras de quienes ya nos visitaron.</p>
-  <!-- ══ RESEÑAS ══ Edítalas directamente en el HTML abajo -->
+  <!-- ══ RESEÑAS — edítalas directamente aquí, 9 en total ══ -->
   <div class="reviews-grid">
 
     <div class="review-card">
@@ -459,37 +224,10 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
 
     <div class="review-card">
       <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="review-text">"El flan napolitano es simplemente el mejor que he probado en Córdoba. Se nota que todo está hecho en casa con ingredientes frescos cada día."</p>
-      <div class="review-footer">
-        <div class="author-avatar">ET</div>
-        <div><div class="author-name">Eduardo Torres</div><div class="author-meta">Hace 4 semanas</div><div class="review-source-badge">Google</div></div>
-      </div>
-    </div>
-
-    <div class="review-card">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="review-text">"Hice un pedido a domicilio para una reunión familiar y todos quedaron encantados. Llegó todo caliente y bien presentado. El servicio por WhatsApp es rapidísimo."</p>
-      <div class="review-footer">
-        <div class="author-avatar">SM</div>
-        <div><div class="author-name">Sofía Martínez</div><div class="author-meta">Hace 1 semana</div><div class="review-source-badge">Facebook</div></div>
-      </div>
-    </div>
-
-    <div class="review-card">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
       <p class="review-text">"Primera vez que venía y ya quiero regresar. Las enchiladas verdes y el arroz con leche fueron perfectos. Lugar bonito, limpio y con buen ambiente familiar."</p>
       <div class="review-footer">
         <div class="author-avatar">MR</div>
         <div><div class="author-name">Miguel Ángel Ruiz</div><div class="author-meta">Hace 2 semanas</div><div class="review-source-badge">Google</div></div>
-      </div>
-    </div>
-
-    <div class="review-card">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="review-text">"Los chiles en nogada son de temporada real, no de los que los sirven todo el año. Ese detalle dice mucho del cuidado que le ponen a cada platillo."</p>
-      <div class="review-footer">
-        <div class="author-avatar">VC</div>
-        <div><div class="author-name">Verónica Castillo</div><div class="author-meta">Hace 3 semanas</div><div class="review-source-badge">Google</div></div>
       </div>
     </div>
 
@@ -518,10 +256,10 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
         WhatsApp directo
       </a>
       <!-- ══ CAMBIA el número de teléfono aquí ══ -->
-      <a href="tel:+5212345678901" class="btn-white-outline">Llamar ahora</a>
+      <a href="tel:+522712396427" class="btn-white-outline">Llamar ahora</a>
     </div>
+    <!-- ══ CAMBIA dirección y horarios aquí ══ -->
     <div class="contact-info-grid">
-      <!-- ══ CAMBIA la dirección y horarios aquí ══ -->
       <div class="contact-info-item"><div class="contact-info-label">Dirección</div><div class="contact-info-value">Calle Ejemplo 123, Centro</div></div>
       <div class="contact-info-item"><div class="contact-info-label">Lun – Vie</div><div class="contact-info-value">8:00 – 21:00</div></div>
       <div class="contact-info-item"><div class="contact-info-label">Sábado</div><div class="contact-info-value">9:00 – 21:00</div></div>
@@ -529,14 +267,9 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
       <div class="contact-info-item"><div class="contact-info-label">Domicilio</div><div class="contact-info-value">Sí, zona centro</div></div>
     </div>
   </div>
-  <!-- ══ MAPA ══
-       Ve a Google Maps → busca tu dirección → Compartir → Insertar mapa
-       → copia el src del iframe y pégalo aquí abajo ══ -->
+  <!-- ══ MAPA — ve a Google Maps → busca la dirección → Compartir → Insertar mapa → copia el src del iframe ══ -->
   <div class="map-wrapper">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60408.49!2d-96.9239!3d18.8834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c4e51f61c23423%3A0x6e98b3f2d1bf6e95!2sC%C3%B3rdoba%2C%20Ver.!5e0!3m2!1ses!2smx!4v1700000000000"
-      allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación La Mesa">
-    </iframe>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3774.844108110611!2d-96.9373943!3d18.8939958!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c4e569b6d0c511%3A0x56c678cd7e7c621e!2sParque%2021%20de%20Mayo!5e0!3m2!1ses-419!2smx!4v1778531393711!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     <div class="map-label">📍 La Mesa · Córdoba, Veracruz</div>
   </div>
 </section>
@@ -553,206 +286,6 @@ footer{background:var(--espresso);color:rgba(250,247,242,0.42);padding:2.2rem 5r
   <div>© 2024 La Mesa · Córdoba, Veracruz</div>
 </footer>
 
-<script>
-// ═══════════════════════════════════════════════════
-//  MENÚ — edita aquí los platillos
-// ═══════════════════════════════════════════════════
-const MENU = [
-  {name:'Sopa de Lima',        price:'$85',  desc:'Receta yucateca con tiras de tortilla tostada, cilantro fresco y chile habanero.',                          cat:'entrada',   badge:'pop'},
-  {name:'Tostadas de Tinga',   price:'$75',  desc:'Pollo deshebrado en salsa de jitomate con chipotle, crema y queso fresco.',                                  cat:'entrada',   badge:''},
-  {name:'Guacamole Artesanal', price:'$70',  desc:'Aguacate Hass molcajeteado con jitomate, cebolla morada, limón y cilantro al momento.',                      cat:'entrada',   badge:''},
-  {name:'Mole Negro Oaxaqueño',price:'$165', desc:'Pollo en mole de más de 30 ingredientes, servido con arroz y tortillas hechas a mano.',                      cat:'principal', badge:'pop'},
-  {name:'Camarones al Ajillo', price:'$185', desc:'Camarones frescos del Golfo salteados en mantequilla, ajo y guajillo. Con arroz veracruzano.',               cat:'principal', badge:'new'},
-  {name:'Enchiladas Verdes',   price:'$130', desc:'Tortillas bañadas en salsa de tomatillo y chile serrano, rellenas de pollo con queso panela.',               cat:'principal', badge:''},
-  {name:'Chiles en Nogada',    price:'$175', desc:'Chile poblano relleno de picadillo de temporada, bañado en nogada de nuez de castilla y granada.',           cat:'principal', badge:'pop'},
-  {name:'Arroz a la Tumbada',  price:'$155', desc:'Arroz caldoso estilo veracruzano con mariscos frescos, jitomate y epazote.',                                  cat:'principal', badge:''},
-  {name:'Tres Leches',         price:'$65',  desc:'Esponjoso bizcocho empapado en tres leches, coronado de crema batida y canela.',                              cat:'postre',    badge:'pop'},
-  {name:'Arroz con Leche',     price:'$55',  desc:'Receta de la abuela, con canela, vainilla y pasitas. Servido tibio o frío.',                                  cat:'postre',    badge:''},
-  {name:'Flan Napolitano',     price:'$60',  desc:'Flan suave y cremoso con caramelo artesanal. Hecho en casa cada mañana.',                                     cat:'postre',    badge:''},
-];
-
-// ═══════════════════════════════════════════════════
-//  ESPECIALIDAD DEL DÍA
-//  active: true = visible | false = oculta
-// ═══════════════════════════════════════════════════
-const SPECIAL = {
-  active: true,
-  name:  'Pozole Rojo de Temporada',
-  price: '$120',
-  desc:  'Caldo rojo de maíz cacahuazintle con cerdo deshebrado, orégano, tostadas y todos los toppings. Hecho con receta familiar desde 1985.',
-  note:  'Disponible solo hoy · Porciones limitadas',
-};
-
-// ═══════════════════════════════════════════════════
-//  RENDER MENÚ
-// ═══════════════════════════════════════════════════
-function badgeHTML(b){
-  if(b==='pop') return '<span class="menu-badge badge-pop">⭐ Popular</span>';
-  if(b==='new') return '<span class="menu-badge badge-new">✦ Nuevo</span>';
-  return '';
-}
-
-function renderMenu(filter){
-  const grid = document.getElementById('menuGrid');
-  let html = '';
-
-  if((filter==='todos'||filter==='especial') && SPECIAL.active && SPECIAL.name){
-    html += `<div class="menu-item menu-item-special show" data-cat="especial">
-      <div class="special-shimmer"></div>
-      <div class="special-crown">🍽️</div>
-      <div class="special-content">
-        <div class="special-tag-row">
-          <span class="special-tag">Especialidad del día</span>
-          <span class="special-sublabel">· Hoy en La Mesa</span>
-        </div>
-        <div class="special-name">${SPECIAL.name}</div>
-        <div class="special-desc">${SPECIAL.desc}</div>
-        ${SPECIAL.note?`<div class="special-note">📌 ${SPECIAL.note}</div>`:''}
-      </div>
-      <div class="special-price-wrap">
-        <div class="special-price">${SPECIAL.price}</div>
-        <div class="special-price-label">Precio especial</div>
-      </div>
-    </div>`;
-  }
-
-  if(filter !== 'especial'){
-    const shown = filter === 'todos' ? MENU : MENU.filter(i=>i.cat===filter);
-    html += shown.map(i=>`
-      <div class="menu-item" data-cat="${i.cat}">
-        <div class="menu-item-top">
-          <span class="menu-item-name">${i.name}</span>
-          <span class="menu-item-price">${i.price}</span>
-        </div>
-        <p class="menu-item-desc">${i.desc}</p>
-        ${badgeHTML(i.badge)}
-      </div>`).join('');
-  }
-
-  if(filter==='especial' && (!SPECIAL.active || !SPECIAL.name)){
-    html='<div style="padding:3rem;text-align:center;color:rgba(250,247,242,0.3);font-style:italic;grid-column:1/-1">No hay especialidad activa hoy.</div>';
-  }
-
-  grid.innerHTML = html;
-  requestAnimationFrame(()=>{
-    grid.querySelectorAll('.menu-item:not(.menu-item-special)').forEach((el,i)=>{
-      setTimeout(()=>el.classList.add('show'), i*55);
-    });
-  });
-}
-
-function filterMenu(cat, btn){
-  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  renderMenu(cat);
-}
-
-function initSpecialUI(){
-  const tab    = document.getElementById('specialTab');
-  const banner = document.getElementById('specialBanner');
-  const text   = document.getElementById('specialBannerText');
-  if(SPECIAL.active && SPECIAL.name){
-    tab.style.display = '';
-    banner.classList.add('on');
-    text.textContent = SPECIAL.name + (SPECIAL.note ? ' · ' + SPECIAL.note : '');
-  } else {
-    tab.style.display = 'none';
-    banner.classList.remove('on');
-  }
-}
-
-// ═══════════════════════════════════════════════════
-//  HERO SLIDESHOW
-// ═══════════════════════════════════════════════════
-let heroIdx = 0;
-function initHero(){
-  const slides = document.querySelectorAll('.hero-slide');
-  const dotsEl = document.getElementById('heroDots');
-  dotsEl.innerHTML = Array.from(slides).map((_,i)=>
-    `<button class="hero-dot${i===0?' active':''}" onclick="goHero(${i})"></button>`
-  ).join('');
-  setInterval(()=>goHero((heroIdx+1)%slides.length), 4500);
-}
-function goHero(i){
-  const slides = document.querySelectorAll('.hero-slide');
-  const dots   = document.querySelectorAll('.hero-dot');
-  slides[heroIdx].classList.remove('active');
-  dots[heroIdx].classList.remove('active');
-  heroIdx = i;
-  slides[heroIdx].classList.add('active');
-  dots[heroIdx].classList.add('active');
-}
-
-// ═══════════════════════════════════════════════════
-//  GALLERY CAROUSEL
-// ═══════════════════════════════════════════════════
-let galIdx = 0;
-const GAL_TOTAL = 10;
-
-function initGallery(){
-  const dotsEl = document.getElementById('galleryDots');
-  dotsEl.innerHTML = Array(GAL_TOTAL).fill(0).map((_,i)=>
-    `<button class="g-dot${i===0?' active':''}" onclick="goGallery(${i})"></button>`
-  ).join('');
-  setInterval(()=>goGallery((galIdx+1)%GAL_TOTAL), 4000);
-}
-function goGallery(i){
-  galIdx = i;
-  document.getElementById('galleryTrack').style.transform = `translateX(-${i*100}%)`;
-  document.querySelectorAll('.g-dot').forEach((d,j)=>d.classList.toggle('active',j===i));
-  document.getElementById('galleryCounter').textContent = `${i+1} / ${GAL_TOTAL}`;
-}
-function moveGallery(dir){
-  goGallery((galIdx+dir+GAL_TOTAL)%GAL_TOTAL);
-}
-
-// ═══════════════════════════════════════════════════
-//  OPEN STATUS — compara hora local con horarios
-// ═══════════════════════════════════════════════════
-function updateOpenStatus(){
-  const now = new Date();
-  const day = now.getDay(); // 0=Dom … 6=Sab
-  const h   = now.getHours() + now.getMinutes()/60;
-  const open =
-    (day>=1 && day<=5 && h>=8  && h<21) ||
-    (day===6             && h>=9  && h<21) ||
-    (day===0             && h>=9  && h<17);
-  const el = document.getElementById('openStatus');
-  if(el) el.innerHTML = open
-    ? '<div class="dot-live dot-open"></div> Abierto ahora'
-    : '<div class="dot-live dot-closed"></div> Cerrado ahora';
-}
-
-// ═══════════════════════════════════════════════════
-//  SCROLL ANIMATIONS
-// ═══════════════════════════════════════════════════
-function initScrollAnim(){
-  const obs = new IntersectionObserver(entries=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){
-        e.target.style.opacity='1';
-        e.target.style.transform='translateY(0)';
-      }
-    });
-  },{threshold:0.08});
-  document.querySelectorAll('.review-card,.hour-item').forEach(el=>{
-    el.style.cssText+='opacity:0;transform:translateY(20px);transition:opacity 0.5s ease,transform 0.5s ease';
-    obs.observe(el);
-  });
-}
-
-// ═══════════════════════════════════════════════════
-//  INIT
-// ═══════════════════════════════════════════════════
-document.addEventListener('DOMContentLoaded',()=>{
-  renderMenu('todos');
-  initSpecialUI();
-  initHero();
-  initGallery();
-  updateOpenStatus();
-  setInterval(updateOpenStatus, 60000);
-  initScrollAnim();
-});
-</script>
+<script src="main.js"></script>
 </body>
 </html>
